@@ -1,0 +1,16 @@
+# 运行时数据与本地环境（不要提交）
+out/
+_data/
+_t/
+_proto/
+图片/
+tools/
+
+# 编译产物
+*.exe
+*.pdb
+*.log
+
+# 登录凭证（SessData / bili_jct 在里面，绝对不能传）
+config.json
+**/BiliDanmakuData/
